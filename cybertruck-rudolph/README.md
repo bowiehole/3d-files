@@ -38,7 +38,7 @@ File: `cybertruck_rudolph_nose_magnet_3mag_scoops_P2S_PLA.3mf`.
 
 ## Hardware / Parts
 
-No store links are listed here: our project notes record the measured specs below, but not a verified product link for any of these parts.
+Any parts that match the specs below will work. The Amazon links are suggested options, not required brands.
 
 **Nose (3-magnet mount)**
 
@@ -47,6 +47,14 @@ No store links are listed here: our project notes record the measured specs belo
 | Pot magnets with M4 threaded boss | 3 | Ø16 mm face, 5 mm body, 13 mm overall including the 8 mm boss, boss Ø6.02 mm, M4 thread about 6.6 mm deep |
 | Brass heat-set inserts | 3 | Kadrick M4×8 (tip 5.0 mm, widest knurl about 5.5 mm). The printed insert hole is 5.10 mm, confirmed on a test coupon. Heat-set from the open magnet-pocket side, through the boss bore. |
 | M4 studs | 3 | About 15.5 mm long, cut from 25 mm M4 bolts (about 6 mm into the magnet + 1.5 mm gap + 8 mm into the insert) |
+
+**Suggested options for the nose (Amazon)**
+
+| Part | Suggested option |
+|------|------------------|
+| Pot magnets (3) | [VNDUEEY 45 Pack 25 LBS Magnetic Hooks](https://www.amazon.com/dp/B0FJ8CCBDY). Unscrew the steel hooks and use the magnet bases, which have a threaded hole. The listing gives the size as 0.63 inch (about 16 mm). Check that the thread is M4 and that the base matches the specs above before relying on it. |
+| Heat-set inserts (3) | [Kadrick 520Pcs M2–M5 Threaded Inserts Assortment Kit](https://www.amazon.com/dp/B0D5V3TZLB). Use the M4×8 brass inserts from the kit. |
+| M4 studs (3) | [Besitu 1760pcs M2–M5 Metric Screw Assortment Kit](https://www.amazon.com/dp/B0C38YFL3D). Cut M4 bolts down to about 15.5 mm studs. The listing gives the kit's M4 bolt lengths as 8, 12, 16 and 20 mm, so start from a 16 or 20 mm M4 bolt. |
 
 **Antlers (per antler)**
 
