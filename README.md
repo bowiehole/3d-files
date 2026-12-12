@@ -15,5 +15,5 @@ project-name/
 | [cybertruck-mirror-bolt](cybertruck-mirror-bolt/) | Cybertruck mirror attach point → bolt mount |
 | [cybertruck-mirror-gopro](cybertruck-mirror-gopro/) | Cybertruck mirror attach point → GoPro mount |
 | [cybertruck-rack-dji-mic-3](cybertruck-rack-dji-mic-3/) | Cybertruck rack mount → DJI Mic 3 holder |
+| [cybertruck-rudolph](cybertruck-rudolph/) | Cybertruck Rudolph antlers with replaceable roof plate + magnet-mount Rudolph nose (modified from Pops, CC BY-NC-SA 4.0) |
 
-This repository is private.
