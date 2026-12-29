@@ -1,6 +1,6 @@
 # Tesla Model Y screen photo frame
 
-Landscape slide-in photo frame for a standard 2" × 3" wallet photo. Clips onto the top edge of a Tesla Model Y / Model Y L center display.
+Landscape slide-in photo frame for a standard 2" × 3" wallet photo. Clips onto the top edge of a Tesla Model Y center display. Not tested on the Model Y L.
 
 ![Multi-view dimension preview of the Tesla screen photo frame v5](tesla_screen_photo_frame_2x3_v5_preview.png)
 
